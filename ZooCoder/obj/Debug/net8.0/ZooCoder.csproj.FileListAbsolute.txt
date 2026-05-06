@@ -55,3 +55,16 @@
 /workspaces/ZooCoder9/ZooCoder/bin/Debug/net8.0/runtimes/win-x86/native/e_sqlite3.dll
 /workspaces/ZooCoder9/ZooCoder/obj/Debug/net8.0/ZooCoder.csproj.AssemblyReference.cache
 /workspaces/ZooCoder9/ZooCoder/obj/Debug/net8.0/ZooCoder.csproj.Up2Date
+/workspaces/ZooCoder/ZooCoder/obj/Debug/net8.0/ZooCoder.csproj.AssemblyReference.cache
+/workspaces/ZooCoder/ZooCoder/obj/Debug/net8.0/rpswa.dswa.cache.json
+/workspaces/ZooCoder/ZooCoder/obj/Debug/net8.0/ZooCoder.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/ZooCoder/ZooCoder/obj/Debug/net8.0/ZooCoder.AssemblyInfoInputs.cache
+/workspaces/ZooCoder/ZooCoder/obj/Debug/net8.0/ZooCoder.AssemblyInfo.cs
+/workspaces/ZooCoder/ZooCoder/obj/Debug/net8.0/ZooCoder.csproj.CoreCompileInputs.cache
+/workspaces/ZooCoder/ZooCoder/obj/Debug/net8.0/ZooCoder.MvcApplicationPartsAssemblyInfo.cache
+/workspaces/ZooCoder/ZooCoder/obj/Debug/net8.0/ZooCoder.RazorAssemblyInfo.cache
+/workspaces/ZooCoder/ZooCoder/obj/Debug/net8.0/ZooCoder.RazorAssemblyInfo.cs
+/workspaces/ZooCoder/ZooCoder/obj/Debug/net8.0/ZooCoder.sourcelink.json
+/workspaces/ZooCoder/ZooCoder/obj/Debug/net8.0/ZooCoder.dll
+/workspaces/ZooCoder/ZooCoder/obj/Debug/net8.0/refint/ZooCoder.dll
+/workspaces/ZooCoder/ZooCoder/obj/Debug/net8.0/ZooCoder.pdb
